@@ -44,8 +44,8 @@ export default function TabLayout() {
                 options={{
                     title: 'Descobertas',
                     tabBarIcon: ({ color, focused }) => (
-                        <AntDesign
-                            name={focused ? 'circledown' : 'circledowno'} color={color} size={24} />
+                        <AntDesign 
+                        name={focused ? 'exclamation' : 'exclamation-circle'} color={color} size={24} />
                     ),
                 }}
             />

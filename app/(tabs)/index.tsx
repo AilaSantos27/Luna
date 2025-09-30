@@ -25,7 +25,7 @@ export default function Index() {
   const [isModalVisible,setIsModalVisible] = useState<boolean>(false);
   const [pickedEmoji, setPickedEmoji]= useState<ImageSourcePropType | undefined>(undefined)
   const [status, requestPermission] = MediaLibrary.usePermissions();
-  const imageRef = useRef<View>(null);
+  const imageRef = useRef<any>(null);
   
 
   if(status === null){
@@ -78,7 +78,7 @@ export default function Index() {
      }
     } else {
       try{
-        const detaUrl = await domtoimage.toJpeg(imageRef.current, {
+        const dataUrl = await domtoimage.toJpeg(imageRef.current, {
           quality: 0.95,
           width: 320,
           height: 440,
