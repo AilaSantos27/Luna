@@ -21,7 +21,7 @@ return (
         />
 
         <Button 
-            color='#5087d4'
+            color='#132445'
             title="Buscar" 
             onPress={buscarCEP} 
             
@@ -46,7 +46,7 @@ return (
 const styles = StyleSheet.create({ 
   container: { 
     flex: 1, 
-    backgroundColor: '#1B1F4A' , 
+    backgroundColor: '#090a24' , 
     alignItems: 'center', 
     justifyContent: 'center', 
     padding: 16, 

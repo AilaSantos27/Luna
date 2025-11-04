@@ -1,7 +1,6 @@
 import * as ImagePicker from 'expo-image-picker';
 import { Text, View, StyleSheet, ImageSourcePropType,Platform} from "react-native";
 import ImageViewer from '@/components/ImageViewer';
-import { Image } from "expo-image";
 import Button from '@/components/Button';
 import IconButton from "@/components/IconButton";
 import CircleButton from "@/components/CircleButton";
@@ -14,11 +13,6 @@ import {useState, useRef} from 'react'
 import {captureRef} from 'react-native-view-shot';
 import domtoimage from 'dom-to-image';
 
-
-
-
-const PlaceholderImage = require('@/assets/images/luabrilhante.jpg');
-
 export default function Index() {
   const [selectedImage, setSelectedImage] = useState<string | undefined>(undefined);
   const [showAppOptions, setShowAppOptions] = useState<boolean>(false);
@@ -26,7 +20,7 @@ export default function Index() {
   const [pickedEmoji, setPickedEmoji]= useState<ImageSourcePropType | undefined>(undefined)
   const [status, requestPermission] = MediaLibrary.usePermissions();
   const imageRef = useRef<any>(null);
-  
+  const PlaceholderImage = require('@/assets/images/luabrilhante.jpg');
 
   if(status === null){
     requestPermission();
@@ -128,7 +122,7 @@ export default function Index() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#1B1F4A',
+    backgroundColor: '#090a24',
     justifyContent: "center",
     alignItems: "center",
   },

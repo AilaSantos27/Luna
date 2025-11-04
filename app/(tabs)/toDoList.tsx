@@ -18,7 +18,7 @@ export default function App() {
                     placeholderTextColor="white" // 
                     onChangeText={setNovaTarefa}
                 />
-                <Button color="#508ed4" title="Adicionar" onPress={adicionarTarefa} />
+                <Button color="#132445" title="Adicionar" onPress={adicionarTarefa} />
             </View>
 
             <FlatList
@@ -28,7 +28,7 @@ export default function App() {
                     <View style={styles.tarefaContainer}>
                         <Text style={styles.tarefaTexto}>{item.texto}</Text>
                         <TouchableOpacity onPress={() => removerTarefa(item.id)}>
-                                <Ionicons name={"close-circle"} color={"#ccc"} size={24}/>
+                                <Ionicons name={"close-circle"} color={"#132445"} size={24}/>
                         </TouchableOpacity>
                     </View>
                 )}
@@ -38,18 +38,18 @@ export default function App() {
 }
 
 const styles = StyleSheet.create({
-    container: { flex: 1, padding: 25, backgroundColor: '#2C3369' },
+    container: { flex: 1, padding: 25, backgroundColor: '#090a24' },
     titulo: { fontSize: 24, fontWeight: 'bold', textAlign: 'center', marginBottom: 10, color:'white' },
     inputContainer: { flexDirection: 'row', marginBottom: 10 },
     input: { flex:1, borderWidth: 1, borderColor: '#ccc', padding: 10, borderRadius: 5, marginRight: 10, color:'white'},
     tarefaContainer: { 
         flexDirection: 'row', 
         justifyContent: 'space-between', 
-        backgroundColor: '#787FC8', 
+        backgroundColor: '#db990b', 
         padding: 15, 
         marginBottom: 5, 
         borderRadius: 5, 
-        shadowColor: '#000', 
+        shadowColor: '#132445', 
         shadowOpacity: 0.1, 
         shadowRadius: 3, 
         elevation: 2 

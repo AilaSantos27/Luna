@@ -1,7 +1,7 @@
 import { StyleSheet,View, Pressable, Text } from "react-native";
 import FontAwesome from '@expo/vector-icons/FontAwesome';
 
-type Props ={
+type Props = {
     label: string;
     theme?: 'primary';
     onPress?: () => void;
@@ -11,13 +11,13 @@ export default function Button ({label, theme, onPress}: Props){
     if (theme ==='primary'){
         return(
             <View
-            style={[styles.buttonContainer,
-                {borderWidth: 4, borderColor:'#3643a3',borderRadius: 18},
+            style={[
+                styles.buttonContainer,
+                {borderWidth: 4, borderColor:'#0e192e',borderRadius: 18},
             ]}>
-                <Pressable
-                style={[styles.button,{backgroundColor:'#575f96'}]} onPress={onPress}>
-                <FontAwesome name='picture-o'size={18} color= "#b4bac2" style={styles.buttonIcon}/>
-                <Text style={[styles.buttonLabel,{color: '#b4bac2'}]}>{label}</Text>
+                <Pressable style={[styles.button,{backgroundColor:'#132445'}]} onPress={onPress}>
+                <FontAwesome name='picture-o'size={18} color= "#ffffffff" style={styles.buttonIcon}/>
+                <Text style={[styles.buttonLabel,{color: '#ffffffff'}]}>{label}</Text>
                 </Pressable>
             </View>
         );

@@ -13,7 +13,7 @@ Cheia: totalmente iluminada, é plenitude.{'\n'}
 
 Minguante: a luz diminui, é tempo de recolhimento.{'\n'}
 
-Um ciclo eterno de luz e sombra, como a própria vida..</Text>
+Um ciclo eterno de luz e sombra, como a própria vida...</Text>
             
         </View>
     );
@@ -21,7 +21,7 @@ Um ciclo eterno de luz e sombra, como a própria vida..</Text>
 const styles = StyleSheet.create({
     container: {
         flex: 1,
-        backgroundColor: '#1B1F4A',
+        backgroundColor: '#090a24',
         justifyContent: "center",
         alignItems: "center",
     },

@@ -1,31 +1,28 @@
-import{View, Pressable, StyleSheet} from 'react-native';
-import MaterialIcoin from '@expo/vector-icons/MaterialIcons';
+import { View, Pressable, StyleSheet, Text } from 'react-native';
 import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 
 type Props = {
-    icon: keyof typeof MaterialIcons.glyphMap;
-    label:string;
-    onPress:() =>void;
+  icon: keyof typeof MaterialIcons.glyphMap;
+  label: string;
+  onPress: () => void;
 };
 
-export default function IconButton({icon, label, onPress}: Props){
-
-  return(
-            <Pressable style={styles.IconButton} onPress={onPress}>
-                <MaterialIcoin nome="add" size={38} color="#25292e"/>
-                <text style={styles.IconButtonLabel}>{label}</text>
-            </Pressable>
-       
-    );
+export default function IconButton({ icon, label, onPress }: Props) {
+  return (
+    <Pressable style={styles.iconButton} onPress={onPress}>
+      <MaterialIcons name={icon} size={38} color="#25292e" />
+      <Text style={styles.iconButtonLabel}>{label}</Text>
+    </Pressable>
+  );
 }
- 
-const styles = StyleSheet. create({
-    IconButton: {
-        justifyContent: 'center',
-        alignItems: 'center',
-    },
-    IconButtonLabel:{
-        color: '#fff',
-        marginTop: 12,
-    },
+
+const styles = StyleSheet.create({
+  iconButton: {
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  iconButtonLabel: {
+    color: '#fff',
+    marginTop: 12,
+  },
 });

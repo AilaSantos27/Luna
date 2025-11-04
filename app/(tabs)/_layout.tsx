@@ -8,14 +8,14 @@ export default function TabLayout() {
     return (
         <Tabs
             screenOptions={{
-                tabBarActiveTintColor: '#5087d4',
+                tabBarActiveTintColor: '#db990b',
                 headerStyle: {
-                    backgroundColor: '#1B1F4A',
+                    backgroundColor: '#0b0c1f',
                 },
                 headerShadowVisible: false,
                 headerTintColor: '#fff',
                 tabBarStyle: {
-                    backgroundColor: '#1B1F4A',
+                    backgroundColor: '#0b0c1f',
                 },
 
             }}
@@ -56,6 +56,17 @@ export default function TabLayout() {
                     tabBarIcon: ({ color, focused }) => (
                         <Ionicons
                             name={focused ? 'location-outline' : 'location-sharp'} color={color} size={24} />
+                    ),
+                }}
+            />
+
+            <Tabs.Screen
+                name="imagens"
+                options={{
+                    title: 'Espaco',
+                    tabBarIcon: ({ color, focused }) => (
+                        <Ionicons
+                            name={focused ? 'planet-outline' : 'planet-sharp'} color={color} size={24} />
                     ),
                 }}
             />
